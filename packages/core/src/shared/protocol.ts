@@ -179,7 +179,11 @@ export interface LegacyContextFields {
     /** @deprecated Use `ctx.mcpReq.notify` */
     sendNotification: (notification: Notification) => Promise<void>;
     /** @deprecated Use `ctx.mcpReq.send` */
-    sendRequest: <T extends StandardSchemaV1>(request: Request, resultSchema: T, options?: RequestOptions) => Promise<StandardSchemaV1.InferOutput<T>>;
+    sendRequest: <T extends StandardSchemaV1>(
+        request: Request,
+        resultSchema: T,
+        options?: RequestOptions
+    ) => Promise<StandardSchemaV1.InferOutput<T>>;
     /** @deprecated Use `ctx.task?.store` */
     taskStore?: TaskContext['store'];
     /** @deprecated Use `ctx.task?.id` */
